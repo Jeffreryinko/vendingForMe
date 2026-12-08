@@ -1161,16 +1161,16 @@
   {
    "month": "2026-12",
    "file": "raw-2026-12.json",
-   "videos": 595,
-   "comments": 2445,
+   "videos": 647,
+   "comments": 2662,
    "checkedAt": "2026-12-04",
    "live": true
   },
   {
    "month": "2026-11",
    "file": "raw-2026-11.json",
-   "videos": 3879,
-   "comments": 16471,
+   "videos": 3881,
+   "comments": 16484,
    "checkedAt": "2026-12-05",
    "live": true
   },
@@ -1432,16 +1432,16 @@
   {
    "month": "2026-12",
    "file": "talk-2026-12.json",
-   "videos": 69,
-   "comments": 278,
+   "videos": 75,
+   "comments": 305,
    "checkedAt": "2026-12-04",
    "live": true
   },
   {
    "month": "2026-11",
    "file": "talk-2026-11.json",
-   "videos": 634,
-   "comments": 2592,
+   "videos": 635,
+   "comments": 2595,
    "checkedAt": "2026-12-06",
    "live": true
   },
