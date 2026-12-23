@@ -1161,8 +1161,8 @@
   {
    "month": "2026-12",
    "file": "raw-2026-12.json",
-   "videos": 2989,
-   "comments": 12420,
+   "videos": 3017,
+   "comments": 12535,
    "checkedAt": "2026-12-04",
    "live": true
   },
@@ -1432,8 +1432,8 @@
   {
    "month": "2026-12",
    "file": "talk-2026-12.json",
-   "videos": 448,
-   "comments": 1841,
+   "videos": 450,
+   "comments": 1849,
    "checkedAt": "2026-12-04",
    "live": true
   },
