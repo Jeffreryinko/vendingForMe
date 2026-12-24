@@ -24,6 +24,7 @@
 51bodila/jailbreak-ai	314	2026-12-16T19:41:04+00:00
 51bodila/quant-trading-math	3982	2026-12-15T21:42:58+00:00
 A7s-AI/a7s-builder	702	2026-12-20T21:42:19+00:00
+ABurakk/paywall-expert	539	2026-12-24T14:42:22+00:00
 ACE-Music/ACE-Music-V1-Flash	3741	2026-12-17T21:42:30+00:00
 AFK-surf/xnulinux	4225	2026-11-26T21:41:54+00:00
 AFangTeam/PrintLab	270	2026-11-14T09:42:01+00:00
@@ -80,6 +81,7 @@ Beastdrasmelter/microsoft-visio	825	2026-11-11T09:42:06+00:00
 Beatzolattice/anyunlock	400	2026-11-09T09:42:11+00:00
 BeeCaptivate/pc-cleanup-optimizer	247	2026-11-14T09:42:01+00:00
 Belobug/VIctory-Belobug-AMD	4022	2026-11-27T14:42:15+00:00
+BerriAI/litellm	65704	2026-12-24T14:42:22+00:00
 BhaveshPham/tableau-prep-win	436	2026-11-23T09:45:47+00:00
 BigPizzaV3/ClaudeMom	609	2026-11-18T21:44:36+00:00
 BilibiliSponsorBlock/plugin	1293	2026-12-11T20:06:20+00:00
@@ -523,7 +525,7 @@ ThinkOffApp/tensorfold-iphone	403	2026-12-14T20:01:08+00:00
 Thormass007/substance-3d-alt-access	480	2026-11-10T03:42:02+00:00
 ThornDesigner/quicken-deluxe	400	2026-11-09T09:42:11+00:00
 ThreatDefence/agentic-attack-detections	743	2026-11-26T21:41:54+00:00
-Thysrael/Horizon	12520	2026-11-05T01:49:52+00:00
+Thysrael/Horizon	16621	2026-12-24T14:42:22+00:00
 TiElixir/blender-anything	1962	2026-12-22T21:43:28+00:00
 TideSpiderJournal45/androidunlocker	858	2026-11-11T09:42:06+00:00
 Tiototo019/cinebench-2026-desktop-setup	480	2026-11-10T14:42:38+00:00
@@ -685,7 +687,8 @@ antfu/sketch-svg-match	391	2026-12-15T21:42:58+00:00
 anthropics/FlashProve	902	2026-11-05T17:39:41+00:00
 anthropics/claude-quickstarts	20685	2026-11-11T09:42:06+00:00
 anthropics/rattle	32357	2026-12-23T21:42:00+00:00
-anthropics/skills	192732	2026-11-11T09:42:06+00:00
+anthropics/sandbox-runtime	8187	2026-12-24T14:42:22+00:00
+anthropics/skills	211603	2026-12-24T14:42:22+00:00
 antirez/ds4	25163	2026-12-21T09:43:05+00:00
 anton-g-dev2099m4/escape-from-tarkov-spt-aki-10-profile-portable-x64	336	2026-11-22T03:45:54+00:00
 anton-ivanov-97x5/call-of-duty-black-ops-6-warzone-camo-blueprint-operator-l	338	2026-11-22T03:45:54+00:00
@@ -878,6 +881,7 @@ ediblepawns/stake-november-monthly	314	2026-11-05T01:49:52+00:00
 eelbaz/Recursive-Self-Improving-Loopers	639	2026-12-01T21:42:22+00:00
 egoist/mygo-music	1187	2026-11-10T21:42:10+00:00
 egretprairie62787/solana-bot-cli	580	2026-12-02T21:42:24+00:00
+ehmo/imsg	370	2026-12-24T14:42:22+00:00
 eikkapine/jaxe	1097	2026-12-03T21:12:34+00:00
 elastic/elasticsearch	79488	2026-12-11T09:42:38+00:00
 electron/electron	124595	2026-12-24T09:42:40+00:00
@@ -908,6 +912,7 @@ ethanplusai/designtaste	303	2026-12-09T21:42:19+00:00
 ethanplusai/sellbird	10125	2026-12-10T09:42:16+00:00
 eunomia-bpf/ebpfos	373	2026-12-07T21:42:14+00:00
 evanw/esbuild	40378	2026-12-24T09:42:40+00:00
+f/prompts.chat	180841	2026-12-24T14:42:22+00:00
 facebookincubator/origami-oss	665	2026-12-22T21:43:28+00:00
 facebookresearch/DeFormer	531	2026-12-21T19:28:18+00:00
 facebookresearch/loopmap	516	2026-12-10T18:55:23+00:00
@@ -917,7 +922,7 @@ faizfahmi77/ScanDot	545	2026-11-19T02:53:55+00:00
 faizwashere/ScanDot	515	2026-11-19T21:45:07+00:00
 farhatullah0006-art/rx-11-audio-editor-config	1103	2026-11-12T21:41:44+00:00
 farhodzodatojiddin5-cpu/exitlag-optimizer	1103	2026-11-12T21:41:44+00:00
-fastrepl/anarlog	13776	2026-12-23T21:42:00+00:00
+fastrepl/anarlog	13966	2026-12-24T14:42:22+00:00
 felixpy/tailfin	481	2026-12-19T21:42:26+00:00
 felixrajdev2096h7/fivem-citizenfx-adhesive-utility-clean-cleaner-portable-x6	338	2026-11-22T03:45:54+00:00
 fengyiqicoder/awesome-fable-5.2	255	2026-11-14T09:42:01+00:00
@@ -982,12 +987,13 @@ gokayfem/image-to-sculpt	287	2026-11-14T09:42:01+00:00
 golang/go	138479	2026-12-24T09:42:40+00:00
 google-deepmind/formal-papers	1508	2026-12-10T18:55:23+00:00
 google-deepmind/mujoco	17543	2026-11-11T09:42:06+00:00
+google-gemini/demolab	9072	2026-12-24T14:42:22+00:00
 google-gemini/gemini-skills	7290	2026-12-20T09:43:05+00:00
 google-labs-code/stitch-skills	16327	2026-12-04T09:42:31+00:00
 google-research/harness2	33011	2026-12-23T21:42:00+00:00
 google-research/paper-orchestra	4699	2026-11-19T09:46:28+00:00
 google/GNM	8927	2026-12-23T21:42:00+00:00
-google/skills	27130	2026-12-23T21:42:00+00:00
+google/skills	27265	2026-12-24T14:42:22+00:00
 gothamor/gta-vcs-recomp	491	2026-11-05T17:39:41+00:00
 govijr/terminal-mac	2500	2026-11-09T20:06:23+00:00
 grafana/loki	29608	2026-12-09T09:42:17+00:00
@@ -995,7 +1001,7 @@ greenteamsky/mem-labs-2026	333	2026-12-04T21:42:22+00:00
 groschen81-web/secure-desktop-installer	1210	2026-11-12T03:42:02+00:00
 guanmo-ai/ui-moments	419	2026-12-02T21:42:24+00:00
 gylive/google-ultra	2650	2026-11-22T09:45:40+00:00
-hacksider/Deep-Live-Cam	101456	2026-12-23T21:42:00+00:00
+hacksider/Deep-Live-Cam	101656	2026-12-24T14:42:22+00:00
 hariachayan5-dotcom/sp-flash-tool	338	2026-11-24T20:22:53+00:00
 harry0703/MoneyPrinterTurbo	139017	2026-11-05T01:49:52+00:00
 haskaomni/koma-rig	386	2026-12-15T21:42:58+00:00
@@ -1035,12 +1041,14 @@ hunterhughes74/PClabs	364	2026-11-26T19:19:22+00:00
 hyz317/HairDeck	803	2026-11-04T16:02:49+00:00
 iamajmeena/neonclipping	2614	2026-11-25T19:36:37+00:00
 ibelick/skills	1638	2026-12-06T21:42:13+00:00
+ichioda/captain	391	2026-12-24T14:42:22+00:00
 icitycode/capcut-for-windows	338	2026-11-24T03:42:24+00:00
 icodehq/icode-dive	577	2026-12-21T19:28:18+00:00
 igorsyrbu/openboard	464	2026-12-10T18:55:23+00:00
 igwei/topaz-video-ai-win	391	2026-11-23T03:45:29+00:00
 ilsa99/microsoft-365-desktop	1103	2026-11-12T21:41:44+00:00
 imbbbbb/bb-cast	354	2026-12-06T21:42:13+00:00
+imetn/homelab-os	429	2026-12-24T14:42:22+00:00
 immich-app/immich	123298	2026-12-21T09:43:05+00:00
 imnotsharingmyname/pcportastrobot	353	2026-11-14T14:42:19+00:00
 imraywang/ray-sticker-shop	371	2026-11-08T10:47:02+00:00
@@ -1301,6 +1309,7 @@ php/php-src	42012	2026-12-19T09:46:33+00:00
 pierridotite/mobile-agent-testers	424	2026-11-22T21:44:28+00:00
 pihedy/laravel-cobol	246	2026-12-08T03:42:57+00:00
 pinepointer/valorant-external-cheat-x64	361	2026-11-30T02:58:41+00:00
+pingdotgg/t3code	110488	2026-12-24T14:42:22+00:00
 pixel273594/dungeon-keeper-open-source-rts	1058	2026-12-01T09:42:30+00:00
 pixl27/ProjectReLink	483	2026-11-19T21:45:07+00:00
 plug650/geoserver-pro-x64	397	2026-12-02T21:42:24+00:00
@@ -1317,6 +1326,7 @@ priyankavergadia/fde-cookbook	324	2026-12-17T09:42:28+00:00
 prometheus/prometheus	68487	2026-12-09T09:42:17+00:00
 prusa3d/prusa-connect	268	2026-11-21T09:45:28+00:00
 punkpeye/awesome-mcp-servers	98186	2026-11-19T09:46:28+00:00
+pydantic/monty	9770	2026-12-24T14:42:22+00:00
 pydantic/pydantic	30383	2026-12-24T09:42:40+00:00
 qbittorrent/qBittorrent	42725	2026-12-15T09:41:57+00:00
 qianyiai/KuroCat	1757	2026-11-27T21:42:13+00:00
@@ -1439,6 +1449,7 @@ southforemancrack/Lossless-Scaling-Desktop	746	2026-12-24T03:42:37+00:00
 sparktart87/localsend-pro	681	2026-11-30T14:43:03+00:00
 sqlpxc/airhand	508	2026-11-06T16:58:15+00:00
 sshkeda/minecraft-server-on-orange-cloud	447	2026-11-27T21:42:13+00:00
+stablyai/orca	210046	2026-12-24T14:42:22+00:00
 starx237/readable-ai-writing	410	2026-12-05T21:42:19+00:00
 staryone/motlab	394	2026-11-22T21:44:28+00:00
 statorwander4815/reaper-daw	519	2026-12-02T21:42:24+00:00
@@ -1597,6 +1608,7 @@ wrong-nebula/forma	11900	2026-12-07T09:41:53+00:00
 wrong-nebula/sculta	13859	2026-12-08T21:49:51+00:00
 wrong-nebula/tinyNeDO	398	2026-12-13T21:42:28+00:00
 wy51ai/easycolab	260	2026-11-13T14:42:14+00:00
+x119/OpenIHU	193	2026-12-24T14:42:22+00:00
 xFractals/pokopia-native	431	2026-11-08T21:41:32+00:00
 xavier442/pump-fun-desktop	773	2026-11-11T03:41:55+00:00
 xcl-dev/xcl	8581	2026-11-26T21:41:54+00:00
