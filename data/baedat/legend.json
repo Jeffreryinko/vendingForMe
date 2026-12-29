@@ -1131,9 +1131,9 @@
   {
    "month": "2026-12",
    "file": "raw-2026-12.json",
-   "videos": 3736,
-   "comments": 15511,
-   "checkedAt": "2026-12-04",
+   "videos": 3727,
+   "comments": 15383,
+   "checkedAt": "2026-12-29",
    "live": true
   },
   {
@@ -1213,42 +1213,42 @@
    "file": "raw-2026-01.json",
    "videos": 77,
    "comments": 373,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-29"
   },
   {
    "month": "2025-12",
    "file": "raw-2025-12.json",
-   "videos": 67,
-   "comments": 330,
-   "checkedAt": "2026-12-04"
+   "videos": 66,
+   "comments": 325,
+   "checkedAt": "2026-12-29"
   },
   {
    "month": "2025-11",
    "file": "raw-2025-11.json",
    "videos": 88,
-   "comments": 427,
-   "checkedAt": "2026-12-04"
+   "comments": 426,
+   "checkedAt": "2026-12-29"
   },
   {
    "month": "2025-10",
    "file": "raw-2025-10.json",
-   "videos": 90,
-   "comments": 424,
-   "checkedAt": "2026-12-04"
+   "videos": 87,
+   "comments": 409,
+   "checkedAt": "2026-12-29"
   },
   {
    "month": "2025-09",
    "file": "raw-2025-09.json",
    "videos": 107,
    "comments": 516,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-29"
   },
   {
    "month": "2025-08",
    "file": "raw-2025-08.json",
-   "videos": 91,
-   "comments": 427,
-   "checkedAt": "2026-12-04"
+   "videos": 90,
+   "comments": 421,
+   "checkedAt": "2026-12-29"
   },
   {
    "month": "2025-07",
@@ -1403,8 +1403,8 @@
    "month": "2026-12",
    "file": "talk-2026-12.json",
    "videos": 566,
-   "comments": 2311,
-   "checkedAt": "2026-12-04",
+   "comments": 2296,
+   "checkedAt": "2026-12-29",
    "live": true
   },
   {
