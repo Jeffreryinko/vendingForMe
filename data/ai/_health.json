@@ -1,1 +1,1 @@
-{}
+{"post/kakao":{"since":"2027-01-02T10:04:31+09:00","n":1,"err":"ConnectTimeout: HTTPSConnectionPool(host='tech.kakao.com', port=443): Max retries exceeded with ","last":"2027-01-02T10:04:31+09:00"}}
